@@ -523,5 +523,10 @@
     "gui.theme.default": "Originali",
     "gui.theme.dark": "Scura",
     "gui.theme.highContrast": "Elevato Contrasto",
-    "gui.gui.defaultProjectTitle": "Progetto Scratch"
+    "gui.gui.defaultProjectTitle": "Progetto Scratch",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
 }

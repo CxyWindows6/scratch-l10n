@@ -523,5 +523,10 @@
     "gui.theme.default": "オリジナル",
     "gui.theme.dark": "ダーク",
     "gui.theme.highContrast": "ハイコントラスト",
-    "gui.gui.defaultProjectTitle": "Scratchのプロジェクト"
+    "gui.gui.defaultProjectTitle": "Scratchのプロジェクト",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
 }

@@ -305,7 +305,12 @@ export default {
     "gui.sharedMessages.sprite": "Анагӡаҩ {index}",
     "gui.sharedMessages.pop": "апоп",
     "gui.sharedMessages.replaceProjectWarning": "Иалаԥсахтәума абри апроект аҵанакы?",
-    "gui.sharedMessages.loadFromComputerTitle": "Иҭагалатәуп акомпиутер аҟынтәи"
+    "gui.sharedMessages.loadFromComputerTitle": "Иҭагалатәуп акомпиутер аҟынтәи",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "af": {
     "gui.alerts.tryAgain": "Probeer Weer",
@@ -612,7 +617,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Vervang inhoud van die huidige projek?",
-    "gui.sharedMessages.loadFromComputerTitle": "Laai van jou rekenaar"
+    "gui.sharedMessages.loadFromComputerTitle": "Laai van jou rekenaar",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ar": {
     "gui.alerts.tryAgain": "حاول ثانيةً",
@@ -919,7 +929,12 @@ export default {
     "gui.sharedMessages.sprite": "الكائن {index}",
     "gui.sharedMessages.pop": "بُب",
     "gui.sharedMessages.replaceProjectWarning": "هل تريد الاستغناء عن محتويات المشروع الحالي؟",
-    "gui.sharedMessages.loadFromComputerTitle": "التحميل من حاسوبك"
+    "gui.sharedMessages.loadFromComputerTitle": "التحميل من حاسوبك",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "am": {
     "gui.alerts.tryAgain": "Try Again",
@@ -1226,7 +1241,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "an": {
     "gui.alerts.tryAgain": "Torna a prebar-lo",
@@ -1533,7 +1553,12 @@ export default {
     "gui.sharedMessages.sprite": "Obchecto{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Reemplazar lo conteniu d'o prochecto actual?",
-    "gui.sharedMessages.loadFromComputerTitle": "Cargar dende lo tuyo ordinador"
+    "gui.sharedMessages.loadFromComputerTitle": "Cargar dende lo tuyo ordinador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ast": {
     "gui.alerts.tryAgain": "Intentar otra vuelta",
@@ -1840,7 +1865,12 @@ export default {
     "gui.sharedMessages.sprite": "Personax {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "¿Reemplazar conteníos del proyeutu actual?",
-    "gui.sharedMessages.loadFromComputerTitle": "Cargar del to ordenador"
+    "gui.sharedMessages.loadFromComputerTitle": "Cargar del to ordenador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "az": {
     "gui.alerts.tryAgain": "Try Again",
@@ -2147,7 +2177,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "id": {
     "gui.alerts.tryAgain": "Coba Lagi",
@@ -2454,7 +2489,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Ganti isi dari karya sekarang?",
-    "gui.sharedMessages.loadFromComputerTitle": "Muat dari komputermu"
+    "gui.sharedMessages.loadFromComputerTitle": "Muat dari komputermu",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "bn": {
     "gui.alerts.tryAgain": "আবার চেষ্টা কর",
@@ -2761,7 +2801,12 @@ export default {
     "gui.sharedMessages.sprite": "স্প্রাইট{index} ",
     "gui.sharedMessages.pop": "পপ",
     "gui.sharedMessages.replaceProjectWarning": "বর্তমান প্রজেক্ট এর কনটেন্ট প্রতিস্থাপন করবে? ",
-    "gui.sharedMessages.loadFromComputerTitle": " তোমার কম্পিউটার থেকে লোড কর"
+    "gui.sharedMessages.loadFromComputerTitle": " তোমার কম্পিউটার থেকে লোড কর",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "be": {
     "gui.alerts.tryAgain": "Паспрабуйце яшчэ",
@@ -3068,7 +3113,12 @@ export default {
     "gui.sharedMessages.sprite": "Спрайт {index}",
     "gui.sharedMessages.pop": "поп",
     "gui.sharedMessages.replaceProjectWarning": "Замяніць змесціва гэтага праекта?",
-    "gui.sharedMessages.loadFromComputerTitle": "Загрузіць з камп'ютара"
+    "gui.sharedMessages.loadFromComputerTitle": "Загрузіць з камп'ютара",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "bg": {
     "gui.alerts.tryAgain": "Опитай пак",
@@ -3375,7 +3425,12 @@ export default {
     "gui.sharedMessages.sprite": "Спрайт {index}",
     "gui.sharedMessages.pop": "пук",
     "gui.sharedMessages.replaceProjectWarning": "Да се замени ли съдържанието от текущия проект?",
-    "gui.sharedMessages.loadFromComputerTitle": "Зареди от своя компютър"
+    "gui.sharedMessages.loadFromComputerTitle": "Зареди от своя компютър",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ca": {
     "gui.alerts.tryAgain": "Torna-ho a intentar",
@@ -3682,7 +3737,12 @@ export default {
     "gui.sharedMessages.sprite": "Personatge{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Vols substituir els continguts del projecte actual?",
-    "gui.sharedMessages.loadFromComputerTitle": "Carrega des del teu ordinador"
+    "gui.sharedMessages.loadFromComputerTitle": "Carrega des del teu ordinador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "cs": {
     "gui.alerts.tryAgain": "Zkusit znovu",
@@ -3989,7 +4049,12 @@ export default {
     "gui.sharedMessages.sprite": "Postava{index}",
     "gui.sharedMessages.pop": "prask",
     "gui.sharedMessages.replaceProjectWarning": "Nahradit obsah aktuálního projektu?",
-    "gui.sharedMessages.loadFromComputerTitle": "Načti z tvého počítače"
+    "gui.sharedMessages.loadFromComputerTitle": "Načti z tvého počítače",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "cy": {
     "gui.alerts.tryAgain": "Ceisio Eto",
@@ -4296,7 +4361,12 @@ export default {
     "gui.sharedMessages.sprite": "Corlun{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Newid cynnwys y project hwn?",
-    "gui.sharedMessages.loadFromComputerTitle": "Llwytho o'ch cyfrifiadur"
+    "gui.sharedMessages.loadFromComputerTitle": "Llwytho o'ch cyfrifiadur",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "da": {
     "gui.alerts.tryAgain": "Prøv igen",
@@ -4603,7 +4673,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "knald",
     "gui.sharedMessages.replaceProjectWarning": "Erstat indholdet af det nuværende projekt?",
-    "gui.sharedMessages.loadFromComputerTitle": "Hent fra din computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Hent fra din computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "de": {
     "gui.alerts.tryAgain": "Erneut versuchen",
@@ -4910,7 +4985,12 @@ export default {
     "gui.sharedMessages.sprite": "Figur{index}",
     "gui.sharedMessages.pop": "Plopp",
     "gui.sharedMessages.replaceProjectWarning": "Inhalte des aktuellen Projektes ersetzen?",
-    "gui.sharedMessages.loadFromComputerTitle": "Von deinem Computer hochladen"
+    "gui.sharedMessages.loadFromComputerTitle": "Von deinem Computer hochladen",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "et": {
     "gui.alerts.tryAgain": "Proovi uuesti",
@@ -5217,7 +5297,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprait{index}",
     "gui.sharedMessages.pop": "pops",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "el": {
     "gui.alerts.tryAgain": "Δοκίμασε Ξανά",
@@ -5524,7 +5609,12 @@ export default {
     "gui.sharedMessages.sprite": "Αντικείμενο{index}",
     "gui.sharedMessages.pop": "ποπ",
     "gui.sharedMessages.replaceProjectWarning": "Αντικατάσταση περιεχομένων του παρόντος έργου;",
-    "gui.sharedMessages.loadFromComputerTitle": "Φόρτωση από τον υπολογιστή σου"
+    "gui.sharedMessages.loadFromComputerTitle": "Φόρτωση από τον υπολογιστή σου",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "en": {
     "gui.alerts.tryAgain": "Try Again",
@@ -5735,6 +5825,11 @@ export default {
     "gui.costumeTab.addSurpriseCostume": "Surprise",
     "gui.costumeTab.addFileBackdrop": "Upload Backdrop",
     "gui.costumeTab.addFileCostume": "Upload Costume",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center",
     "gui.extensionLibrary.chooseAnExtension": "Choose an Extension",
     "gui.monitors.importListColumnPrompt": "Which column should be used (1-{numberOfColumns})?",
     "gui.recordingStep.alertMsg": "Could not start recording",
@@ -6138,7 +6233,12 @@ export default {
     "gui.sharedMessages.sprite": "Objeto{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "¿Reemplazar el contenido del proyecto actual?",
-    "gui.sharedMessages.loadFromComputerTitle": "Cargar desde tu ordenador"
+    "gui.sharedMessages.loadFromComputerTitle": "Cargar desde tu ordenador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "es-419": {
     "gui.alerts.tryAgain": "Vuelve a intentar",
@@ -6445,7 +6545,12 @@ export default {
     "gui.sharedMessages.sprite": "Objeto{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "¿Reemplazar el contenido del proyecto actual?",
-    "gui.sharedMessages.loadFromComputerTitle": "Subir desde tu computador"
+    "gui.sharedMessages.loadFromComputerTitle": "Subir desde tu computador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "eo": {
     "gui.alerts.tryAgain": "Reprovi",
@@ -6752,7 +6857,12 @@ export default {
     "gui.sharedMessages.sprite": "rolulo n-ro {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Forigi enhavon de aktuala projekto, ĉu?",
-    "gui.sharedMessages.loadFromComputerTitle": "Alŝuti de via komputilo"
+    "gui.sharedMessages.loadFromComputerTitle": "Alŝuti de via komputilo",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "eu": {
     "gui.alerts.tryAgain": "Saiatu berriro",
@@ -7059,7 +7169,12 @@ export default {
     "gui.sharedMessages.sprite": "Personaia{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Kargatu zure ordenagailutik"
+    "gui.sharedMessages.loadFromComputerTitle": "Kargatu zure ordenagailutik",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "fa": {
     "gui.alerts.tryAgain": "دوباره تلاش کنید",
@@ -7366,7 +7481,12 @@ export default {
     "gui.sharedMessages.sprite": "شکلک {index}",
     "gui.sharedMessages.pop": "ترکیدن",
     "gui.sharedMessages.replaceProjectWarning": "محتویات پروژه فعلی جایگزین گردد؟",
-    "gui.sharedMessages.loadFromComputerTitle": "بارگذاری از کامپیوتر شما"
+    "gui.sharedMessages.loadFromComputerTitle": "بارگذاری از کامپیوتر شما",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "fil": {
     "gui.alerts.tryAgain": "Subukan Muli",
@@ -7673,7 +7793,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "putok",
     "gui.sharedMessages.replaceProjectWarning": "Palitan ang nilalaman ng kasalukuyang proyekto?",
-    "gui.sharedMessages.loadFromComputerTitle": "I-load mula sa kompyuter mo"
+    "gui.sharedMessages.loadFromComputerTitle": "I-load mula sa kompyuter mo",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "fr": {
     "gui.alerts.tryAgain": "Essayer à nouveau",
@@ -7980,7 +8105,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": " Remplacer le contenu du projet actuel ?",
-    "gui.sharedMessages.loadFromComputerTitle": "Importer depuis votre ordinateur"
+    "gui.sharedMessages.loadFromComputerTitle": "Importer depuis votre ordinateur",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "fy": {
     "gui.alerts.tryAgain": "Besykje nochris",
@@ -8287,7 +8417,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Ynhâld ferfange fan dit projekt?",
-    "gui.sharedMessages.loadFromComputerTitle": "Ynlade fan jo kompjûter ôf"
+    "gui.sharedMessages.loadFromComputerTitle": "Ynlade fan jo kompjûter ôf",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ga": {
     "gui.alerts.tryAgain": "Bain Triail Eile As",
@@ -8594,7 +8729,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprid{index}",
     "gui.sharedMessages.pop": "pléasc",
     "gui.sharedMessages.replaceProjectWarning": "An bhfuil tú cinnte gur mhaith leat ábhar an tionscadail reatha a fhorscríobh?",
-    "gui.sharedMessages.loadFromComputerTitle": "Lódáil ó do ríomhaire"
+    "gui.sharedMessages.loadFromComputerTitle": "Lódáil ó do ríomhaire",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "gd": {
     "gui.alerts.tryAgain": "Feuch ris a-rithist",
@@ -8901,7 +9041,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprìd{index}",
     "gui.sharedMessages.pop": "cnap",
     "gui.sharedMessages.replaceProjectWarning": "A bheil thu airson seo a chur an àite susbaint a’ phròiseict làithrich?",
-    "gui.sharedMessages.loadFromComputerTitle": "Luchdaich on choimpiutair agad"
+    "gui.sharedMessages.loadFromComputerTitle": "Luchdaich on choimpiutair agad",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "gl": {
     "gui.alerts.tryAgain": "Téntao de novo",
@@ -9208,7 +9353,12 @@ export default {
     "gui.sharedMessages.sprite": "Figura{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Cargar desde o teu ordenador"
+    "gui.sharedMessages.loadFromComputerTitle": "Cargar desde o teu ordenador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ko": {
     "gui.alerts.tryAgain": "다시 시도",
@@ -9515,7 +9665,12 @@ export default {
     "gui.sharedMessages.sprite": "스프라이트 {index}",
     "gui.sharedMessages.pop": "팝",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "컴퓨터에서 가져오기"
+    "gui.sharedMessages.loadFromComputerTitle": "컴퓨터에서 가져오기",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ha": {
     "gui.alerts.tryAgain": "sake gwadawa",
@@ -9822,7 +9977,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Shin za a canza abubuwan da ke cikin wannan aikin na yanzu?",
-    "gui.sharedMessages.loadFromComputerTitle": "buɗe daga kwanfutarka"
+    "gui.sharedMessages.loadFromComputerTitle": "buɗe daga kwanfutarka",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "hy": {
     "gui.alerts.tryAgain": "Կրկին փորձեք",
@@ -10129,7 +10289,12 @@ export default {
     "gui.sharedMessages.sprite": "Կերպար {index}",
     "gui.sharedMessages.pop": "փոփ",
     "gui.sharedMessages.replaceProjectWarning": "Փոխարինե՞լ ընթացիկ նախագծի պարունակությունը:",
-    "gui.sharedMessages.loadFromComputerTitle": "Բեռնել համակարգչից"
+    "gui.sharedMessages.loadFromComputerTitle": "Բեռնել համակարգչից",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "he": {
     "gui.alerts.tryAgain": "נסה שוב",
@@ -10436,7 +10601,12 @@ export default {
     "gui.sharedMessages.sprite": "דמות{index}",
     "gui.sharedMessages.pop": "פופ",
     "gui.sharedMessages.replaceProjectWarning": "להחליף את תוכן הפרויקט הנוכחי?",
-    "gui.sharedMessages.loadFromComputerTitle": "טעינה מהמחשב שלך"
+    "gui.sharedMessages.loadFromComputerTitle": "טעינה מהמחשב שלך",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "hi": {
     "gui.alerts.tryAgain": "पुनः प्रयास करें",
@@ -10743,7 +10913,12 @@ export default {
     "gui.sharedMessages.sprite": "स्प्राइट{index}",
     "gui.sharedMessages.pop": "पॉप",
     "gui.sharedMessages.replaceProjectWarning": "वर्तमान परियोजना की सामग्री बदलें?",
-    "gui.sharedMessages.loadFromComputerTitle": "कमप्यूटर से लोङ करें"
+    "gui.sharedMessages.loadFromComputerTitle": "कमप्यूटर से लोङ करें",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "hr": {
     "gui.alerts.tryAgain": "Pokušajte ponovo",
@@ -11050,7 +11225,12 @@ export default {
     "gui.sharedMessages.sprite": "Lik{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "xh": {
     "gui.alerts.tryAgain": "Zama kwakhona",
@@ -11357,7 +11537,12 @@ export default {
     "gui.sharedMessages.sprite": "i-Sprite{index}",
     "gui.sharedMessages.pop": "Gqabhuza",
     "gui.sharedMessages.replaceProjectWarning": "Faka okunye endaweni yoku okuqulethwe yiprojekhth yalo mzuzu?",
-    "gui.sharedMessages.loadFromComputerTitle": "Thata ekhompyutheni yakho"
+    "gui.sharedMessages.loadFromComputerTitle": "Thata ekhompyutheni yakho",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "zu": {
     "gui.alerts.tryAgain": "Zama futhi",
@@ -11664,7 +11849,12 @@ export default {
     "gui.sharedMessages.sprite": "Umlingisi{index}",
     "gui.sharedMessages.pop": "qhumisa",
     "gui.sharedMessages.replaceProjectWarning": "Buyisela imininingwane yeprojekthi yamanje?",
-    "gui.sharedMessages.loadFromComputerTitle": "Thathela kweyakho ikhomputha"
+    "gui.sharedMessages.loadFromComputerTitle": "Thathela kweyakho ikhomputha",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "is": {
     "gui.alerts.tryAgain": "Try Again",
@@ -11971,7 +12161,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "it": {
     "gui.alerts.tryAgain": "Prova di Nuovo",
@@ -12278,7 +12473,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Vuoi rimpiazzare il contenuto del progetto corrente?",
-    "gui.sharedMessages.loadFromComputerTitle": "Carica dal computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Carica dal computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ka": {
     "gui.alerts.tryAgain": "კიდევ სცადე",
@@ -12585,7 +12785,12 @@ export default {
     "gui.sharedMessages.sprite": "სპრაიტი{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "შევანაცვლო მიმდინარე პროექტის შიგთავსი?",
-    "gui.sharedMessages.loadFromComputerTitle": "ატვირთე შენი კომპიუტერიდან"
+    "gui.sharedMessages.loadFromComputerTitle": "ატვირთე შენი კომპიუტერიდან",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "kk": {
     "gui.alerts.tryAgain": "Қайта жасап көр",
@@ -12892,7 +13097,12 @@ export default {
     "gui.sharedMessages.sprite": "Спрайт{index}",
     "gui.sharedMessages.pop": "поп",
     "gui.sharedMessages.replaceProjectWarning": "Ағымдағы проекттің мазмұнын ауыстыру керек пе?",
-    "gui.sharedMessages.loadFromComputerTitle": "Компьютерден жүктеу"
+    "gui.sharedMessages.loadFromComputerTitle": "Компьютерден жүктеу",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "qu": {
     "gui.alerts.tryAgain": "Yapamanta Ruray",
@@ -13199,7 +13409,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprit {index}",
     "gui.sharedMessages.pop": "pup",
     "gui.sharedMessages.replaceProjectWarning": "Musuqmanta ruray Llamkasqaykita?",
-    "gui.sharedMessages.loadFromComputerTitle": "Kumputaduraykimanta Llamkariy"
+    "gui.sharedMessages.loadFromComputerTitle": "Kumputaduraykimanta Llamkariy",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "sw": {
     "gui.alerts.tryAgain": "Jaribu Tena",
@@ -13506,7 +13721,12 @@ export default {
     "gui.sharedMessages.sprite": "Kihusika{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Badilisha yaliyomo kwenye mradi wa sasa?",
-    "gui.sharedMessages.loadFromComputerTitle": "Pakisha kutoka kwa kompyuta yako"
+    "gui.sharedMessages.loadFromComputerTitle": "Pakisha kutoka kwa kompyuta yako",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ht": {
     "gui.alerts.tryAgain": "Eseye ankò",
@@ -13813,7 +14033,12 @@ export default {
     "gui.sharedMessages.sprite": "Aktè{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Ranplase kontni pwojè aktyèl la ?",
-    "gui.sharedMessages.loadFromComputerTitle": "Chaje yon pwojè sou òdinatè w "
+    "gui.sharedMessages.loadFromComputerTitle": "Chaje yon pwojè sou òdinatè w ",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ku": {
     "gui.alerts.tryAgain": "Dîsa Biceribîne",
@@ -14120,7 +14345,12 @@ export default {
     "gui.sharedMessages.sprite": "Pêlîstik {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Bila naveroka projeya heyî were guhertin?",
-    "gui.sharedMessages.loadFromComputerTitle": "Ji kombersa xwe bar bike"
+    "gui.sharedMessages.loadFromComputerTitle": "Ji kombersa xwe bar bike",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ckb": {
     "gui.alerts.tryAgain": "دوبارە هەوڵدەوە",
@@ -14427,7 +14657,12 @@ export default {
     "gui.sharedMessages.sprite": "تەن{index}",
     "gui.sharedMessages.pop": "پۆپ",
     "gui.sharedMessages.replaceProjectWarning": "گۆڕینەوەی ناوەڕۆکی پڕۆژەی ئێستا؟",
-    "gui.sharedMessages.loadFromComputerTitle": "هێنان لە کۆمپیوتەرەکەت"
+    "gui.sharedMessages.loadFromComputerTitle": "هێنان لە کۆمپیوتەرەکەت",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "lv": {
     "gui.alerts.tryAgain": "Mēģini vēlreiz",
@@ -14734,7 +14969,12 @@ export default {
     "gui.sharedMessages.sprite": "Gariņš{index}",
     "gui.sharedMessages.pop": "paukšķis",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "lt": {
     "gui.alerts.tryAgain": "Pabandyk dar kartą",
@@ -15041,7 +15281,12 @@ export default {
     "gui.sharedMessages.sprite": "Veikėjas{index}",
     "gui.sharedMessages.pop": "pokšt",
     "gui.sharedMessages.replaceProjectWarning": "Ar nori pakeisti šio projekto turinį?",
-    "gui.sharedMessages.loadFromComputerTitle": "Įkelti iš kompiuterio"
+    "gui.sharedMessages.loadFromComputerTitle": "Įkelti iš kompiuterio",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "hu": {
     "gui.alerts.tryAgain": "Próbáld újra",
@@ -15348,7 +15593,12 @@ export default {
     "gui.sharedMessages.sprite": "szereplő{index}",
     "gui.sharedMessages.pop": "pukk",
     "gui.sharedMessages.replaceProjectWarning": "Meglévő projekt tartalmának felülírása?",
-    "gui.sharedMessages.loadFromComputerTitle": "Feltöltés saját gépről"
+    "gui.sharedMessages.loadFromComputerTitle": "Feltöltés saját gépről",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "mi": {
     "gui.alerts.tryAgain": "Whakamātauria Anō",
@@ -15655,7 +15905,12 @@ export default {
     "gui.sharedMessages.sprite": "Parehe{index}",
     "gui.sharedMessages.pop": "pakō",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "mn": {
     "gui.alerts.tryAgain": "Дахин оролдох",
@@ -15962,7 +16217,12 @@ export default {
     "gui.sharedMessages.sprite": "Дүрс {index}",
     "gui.sharedMessages.pop": "поп",
     "gui.sharedMessages.replaceProjectWarning": "Одоо хөгжүүлж буй төслийг устган, шинийг нээх үү?",
-    "gui.sharedMessages.loadFromComputerTitle": "Компьютероос төсөл оруулах"
+    "gui.sharedMessages.loadFromComputerTitle": "Компьютероос төсөл оруулах",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "nl": {
     "gui.alerts.tryAgain": "Probeer opnieuw",
@@ -16269,7 +16529,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "plop",
     "gui.sharedMessages.replaceProjectWarning": "Huidige project vervangen?",
-    "gui.sharedMessages.loadFromComputerTitle": "Uploaden vanaf je computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Uploaden vanaf je computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ja": {
     "gui.alerts.tryAgain": "もう一度試す ",
@@ -16576,7 +16841,12 @@ export default {
     "gui.sharedMessages.sprite": "スプライト{index}",
     "gui.sharedMessages.pop": "ポップ",
     "gui.sharedMessages.replaceProjectWarning": "現在のプロジェクトの内容を置き換えますか？",
-    "gui.sharedMessages.loadFromComputerTitle": "コンピューターから読み込む"
+    "gui.sharedMessages.loadFromComputerTitle": "コンピューターから読み込む",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ja-Hira": {
     "gui.alerts.tryAgain": "もういちどためす ",
@@ -16883,7 +17153,12 @@ export default {
     "gui.sharedMessages.sprite": "スプライト{index}",
     "gui.sharedMessages.pop": "ポップ",
     "gui.sharedMessages.replaceProjectWarning": "げんざいのプロジェクトのないようをおきかえますか？",
-    "gui.sharedMessages.loadFromComputerTitle": "コンピューターからよみこむ"
+    "gui.sharedMessages.loadFromComputerTitle": "コンピューターからよみこむ",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "nb": {
     "gui.alerts.tryAgain": "Prøv igjen",
@@ -17190,7 +17465,12 @@ export default {
     "gui.sharedMessages.sprite": "Figur{index}",
     "gui.sharedMessages.pop": "plopp",
     "gui.sharedMessages.replaceProjectWarning": "Starte på nytt uten å lagre?",
-    "gui.sharedMessages.loadFromComputerTitle": "Last opp fra datamaskinen"
+    "gui.sharedMessages.loadFromComputerTitle": "Last opp fra datamaskinen",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "nn": {
     "gui.alerts.tryAgain": "Prøv på nytt",
@@ -17497,7 +17777,12 @@ export default {
     "gui.sharedMessages.sprite": "Figur{index}",
     "gui.sharedMessages.pop": "plopp",
     "gui.sharedMessages.replaceProjectWarning": "Vil du byta ut innhaldet i gjeldande prosjekt?",
-    "gui.sharedMessages.loadFromComputerTitle": "Last opp frå datamaskina"
+    "gui.sharedMessages.loadFromComputerTitle": "Last opp frå datamaskina",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "oc": {
     "gui.alerts.tryAgain": "Tornar ensajar",
@@ -17804,7 +18089,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pòp",
     "gui.sharedMessages.replaceProjectWarning": "Remplaçar los contenguts del projècte en cors ?",
-    "gui.sharedMessages.loadFromComputerTitle": "Carga a partir ton ordenador"
+    "gui.sharedMessages.loadFromComputerTitle": "Carga a partir ton ordenador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "or": {
     "gui.alerts.tryAgain": "ପୁଣିଥରେ ଚେଷ୍ଟା କରନ୍ତୁ",
@@ -18111,7 +18401,12 @@ export default {
     "gui.sharedMessages.sprite": "ସ୍ପ୍ରାଇଟ{index}",
     "gui.sharedMessages.pop": "ପପ୍",
     "gui.sharedMessages.replaceProjectWarning": "ସାମ୍ପ୍ରତିକ ପ୍ରକଳ୍ପର ବିଷୟବସ୍ତୁକୁ ବଦଳାନ୍ତୁ?",
-    "gui.sharedMessages.loadFromComputerTitle": "ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରୁ ଲୋଡ୍ କରନ୍ତୁ"
+    "gui.sharedMessages.loadFromComputerTitle": "ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରୁ ଲୋଡ୍ କରନ୍ତୁ",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "uz": {
     "gui.alerts.tryAgain": "Qaytadan harakat qilib ko'ring",
@@ -18418,7 +18713,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprayt {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Xozirgi loyihani mazmunini almashtiringmi?",
-    "gui.sharedMessages.loadFromComputerTitle": "Kompyuteringizdan yuklab oling"
+    "gui.sharedMessages.loadFromComputerTitle": "Kompyuteringizdan yuklab oling",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "th": {
     "gui.alerts.tryAgain": "ลองใหม่อีกครั้ง",
@@ -18725,7 +19025,12 @@ export default {
     "gui.sharedMessages.sprite": "สไปรต์{index}",
     "gui.sharedMessages.pop": "ป๊อบ",
     "gui.sharedMessages.replaceProjectWarning": "แทนที่เนื้อหาของโครงงานปัจจุบันหรือไม่?",
-    "gui.sharedMessages.loadFromComputerTitle": "อัปโหลดจากคอมพิวเตอร์ของคุณ"
+    "gui.sharedMessages.loadFromComputerTitle": "อัปโหลดจากคอมพิวเตอร์ของคุณ",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "km": {
     "gui.alerts.tryAgain": "ព្យាយាមម្តងទៀត",
@@ -19032,7 +19337,12 @@ export default {
     "gui.sharedMessages.sprite": "តួអង្គ {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "ជំនួសខ្លឹមសារនៃកិច្ចការបច្ចុប្បន្នមែនទេ?",
-    "gui.sharedMessages.loadFromComputerTitle": "ដំណើរការពីកុំព្យូទ័ររបស់អ្នក"
+    "gui.sharedMessages.loadFromComputerTitle": "ដំណើរការពីកុំព្យូទ័ររបស់អ្នក",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "pl": {
     "gui.alerts.tryAgain": "Spróbuj ponownie",
@@ -19339,7 +19649,12 @@ export default {
     "gui.sharedMessages.sprite": "Duszek{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Czy zastąpić zawartość bieżącego projektu?",
-    "gui.sharedMessages.loadFromComputerTitle": "Wczytaj ze swojego komputera"
+    "gui.sharedMessages.loadFromComputerTitle": "Wczytaj ze swojego komputera",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "pt": {
     "gui.alerts.tryAgain": "Tentar de Novo",
@@ -19646,7 +19961,12 @@ export default {
     "gui.sharedMessages.sprite": "o actor {index}",
     "gui.sharedMessages.pop": "Pop!",
     "gui.sharedMessages.replaceProjectWarning": "Substituir o conteúdo do projecto corrente?",
-    "gui.sharedMessages.loadFromComputerTitle": "Carregar a partir do seu computador"
+    "gui.sharedMessages.loadFromComputerTitle": "Carregar a partir do seu computador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "pt-br": {
     "gui.alerts.tryAgain": "Tente Novamente",
@@ -19953,7 +20273,12 @@ export default {
     "gui.sharedMessages.sprite": "Ator{index}",
     "gui.sharedMessages.pop": "saltar",
     "gui.sharedMessages.replaceProjectWarning": "Substituir conteúdos do projeto atual?",
-    "gui.sharedMessages.loadFromComputerTitle": "Carregar do seu computador"
+    "gui.sharedMessages.loadFromComputerTitle": "Carregar do seu computador",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "rap": {
     "gui.alerts.tryAgain": "ka aŋa haka ʾou",
@@ -20260,7 +20585,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "¿e hahaʾo te rua aŋa o te aŋa e aŋa mai ena?",
-    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer"
+    "gui.sharedMessages.loadFromComputerTitle": "Load from your computer",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ro": {
     "gui.alerts.tryAgain": "Încearcă din nou",
@@ -20567,7 +20897,12 @@ export default {
     "gui.sharedMessages.sprite": "Personaj{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Confirmi înlocuirea proiectului curent ?",
-    "gui.sharedMessages.loadFromComputerTitle": "Încarcă de pe calculator"
+    "gui.sharedMessages.loadFromComputerTitle": "Încarcă de pe calculator",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "ru": {
     "gui.alerts.tryAgain": "Попробуй еще раз",
@@ -20874,7 +21209,12 @@ export default {
     "gui.sharedMessages.sprite": "Спрайт {index}",
     "gui.sharedMessages.pop": "поп",
     "gui.sharedMessages.replaceProjectWarning": "Заменить содержимое текущего проекта?",
-    "gui.sharedMessages.loadFromComputerTitle": "Загрузить с компьютера"
+    "gui.sharedMessages.loadFromComputerTitle": "Загрузить с компьютера",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "nso": {
     "gui.alerts.tryAgain": "Leka Gape",
@@ -21181,7 +21521,12 @@ export default {
     "gui.sharedMessages.sprite": "Motšeakarolo{index}",
     "gui.sharedMessages.pop": "thunya",
     "gui.sharedMessages.replaceProjectWarning": "Bea bakeng sa diteng tša projeke ye.",
-    "gui.sharedMessages.loadFromComputerTitle": "Laiša go tšwa khomphuthareng ya gago"
+    "gui.sharedMessages.loadFromComputerTitle": "Laiša go tšwa khomphuthareng ya gago",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "tn": {
     "gui.alerts.tryAgain": "Leka gape",
@@ -21488,7 +21833,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "thwanya",
     "gui.sharedMessages.replaceProjectWarning": "Emisetsa diteng tsa porojeke ya jaanong",
-    "gui.sharedMessages.loadFromComputerTitle": "Tsenya tshedimosetso go tswa mo khomputareng ya gago"
+    "gui.sharedMessages.loadFromComputerTitle": "Tsenya tshedimosetso go tswa mo khomputareng ya gago",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "sk": {
     "gui.alerts.tryAgain": "Skús znova uložiť",
@@ -21795,7 +22145,12 @@ export default {
     "gui.sharedMessages.sprite": "Postava{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Replace contents of the current project?",
-    "gui.sharedMessages.loadFromComputerTitle": "Otvor z počítača"
+    "gui.sharedMessages.loadFromComputerTitle": "Otvor z počítača",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "sl": {
     "gui.alerts.tryAgain": "Poskusi ponovno",
@@ -22102,7 +22457,12 @@ export default {
     "gui.sharedMessages.sprite": "Lik{index}",
     "gui.sharedMessages.pop": "poberi",
     "gui.sharedMessages.replaceProjectWarning": "Ali zamenjam vsebino trenutnega projekta?",
-    "gui.sharedMessages.loadFromComputerTitle": "Naloži z računalnika"
+    "gui.sharedMessages.loadFromComputerTitle": "Naloži z računalnika",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "sr": {
     "gui.alerts.tryAgain": "Покушај поново",
@@ -22409,7 +22769,12 @@ export default {
     "gui.sharedMessages.sprite": "Лик{index}",
     "gui.sharedMessages.pop": "поп",
     "gui.sharedMessages.replaceProjectWarning": "Заменити садржај тренутног пројекта?",
-    "gui.sharedMessages.loadFromComputerTitle": "Пошаљи са свог рачунара"
+    "gui.sharedMessages.loadFromComputerTitle": "Пошаљи са свог рачунара",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "fi": {
     "gui.alerts.tryAgain": "Yritä uudelleen",
@@ -22716,7 +23081,12 @@ export default {
     "gui.sharedMessages.sprite": "Hahmo{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Korvataanko nykyisen projektin sisältö?",
-    "gui.sharedMessages.loadFromComputerTitle": "Avaa tietokoneeltasi"
+    "gui.sharedMessages.loadFromComputerTitle": "Avaa tietokoneeltasi",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "sv": {
     "gui.alerts.tryAgain": "Försök igen",
@@ -23023,7 +23393,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprajt{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Ersätt innehållet i det aktuella projektet?",
-    "gui.sharedMessages.loadFromComputerTitle": "Ladda upp från din dator"
+    "gui.sharedMessages.loadFromComputerTitle": "Ladda upp från din dator",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "vi": {
     "gui.alerts.tryAgain": "Vui lòng thử lại",
@@ -23330,7 +23705,12 @@ export default {
     "gui.sharedMessages.sprite": "Sprite{index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Bạn có muốn thay thế nội dung của dự án hiện tại?",
-    "gui.sharedMessages.loadFromComputerTitle": "Mở từ máy tính"
+    "gui.sharedMessages.loadFromComputerTitle": "Mở từ máy tính",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "tr": {
     "gui.alerts.tryAgain": "Tekrar Dene",
@@ -23637,7 +24017,12 @@ export default {
     "gui.sharedMessages.sprite": "Kukla {index}",
     "gui.sharedMessages.pop": "pop",
     "gui.sharedMessages.replaceProjectWarning": "Mevcut projenin üstüne yazayım mı?",
-    "gui.sharedMessages.loadFromComputerTitle": "Bilgisayarından yükle"
+    "gui.sharedMessages.loadFromComputerTitle": "Bilgisayarından yükle",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "uk": {
     "gui.alerts.tryAgain": "Спробуйте ще раз",
@@ -23944,7 +24329,12 @@ export default {
     "gui.sharedMessages.sprite": "Спрайт{index}",
     "gui.sharedMessages.pop": "поп",
     "gui.sharedMessages.replaceProjectWarning": "Замінити вміст поточного проєкту?",
-    "gui.sharedMessages.loadFromComputerTitle": "Завантажити з вашого комп’ютера"
+    "gui.sharedMessages.loadFromComputerTitle": "Завантажити з вашого комп’ютера",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
   },
   "zh-cn": {
     "gui.alerts.tryAgain": "重试",
@@ -24155,6 +24545,11 @@ export default {
     "gui.costumeTab.addSurpriseCostume": "随机",
     "gui.costumeTab.addFileBackdrop": "上传背景",
     "gui.costumeTab.addFileCostume": "上传造型",
+    "gui.vectoraEditor.loading": "正在加载 Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora 无法打开这个造型。",
+    "gui.vectoraEditor.importNotes": "{count, plural, other {# 条导入提示}}",
+    "gui.vectoraEditor.frameTitle": "Vectora 矢量造型编辑器",
+    "gui.vectoraEditor.rotationCenter": "旋转中心",
     "gui.extensionLibrary.chooseAnExtension": "选择一个扩展",
     "gui.monitors.importListColumnPrompt": "使用第几列（1-{numberOfColumns}）？",
     "gui.recordingStep.alertMsg": "无法启动录音",
@@ -24524,6 +24919,11 @@ export default {
     "gui.costumeTab.addSurpriseCostume": "驚喜",
     "gui.costumeTab.addFileBackdrop": "上傳",
     "gui.costumeTab.addFileCostume": "上傳",
+    "gui.vectoraEditor.loading": "正在載入 Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora 無法開啟這個造型。",
+    "gui.vectoraEditor.importNotes": "{count, plural, other {# 條匯入提示}}",
+    "gui.vectoraEditor.frameTitle": "Vectora 向量造型編輯器",
+    "gui.vectoraEditor.rotationCenter": "旋轉中心",
     "gui.extensionLibrary.chooseAnExtension": "選擇擴充功能",
     "gui.monitors.importListColumnPrompt": "該使用哪一欄（1-{numberOfColumns}）？",
     "gui.recordingStep.alertMsg": "無法開始錄製",

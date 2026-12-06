@@ -523,5 +523,10 @@
     "gui.theme.default": "मूलरूप",
     "gui.theme.dark": "डार्क",
     "gui.theme.highContrast": "हाई कॉन्ट्रास्ट\n ",
-    "gui.gui.defaultProjectTitle": "स्क्रैच परियोजना"
+    "gui.gui.defaultProjectTitle": "स्क्रैच परियोजना",
+    "gui.vectoraEditor.loading": "Loading Vectora…",
+    "gui.vectoraEditor.errorTitle": "Vectora could not open this costume.",
+    "gui.vectoraEditor.importNotes": "{count, plural, one {# import note} other {# import notes}}",
+    "gui.vectoraEditor.frameTitle": "Vectora vector costume editor",
+    "gui.vectoraEditor.rotationCenter": "Rotation center"
 }
